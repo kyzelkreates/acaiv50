@@ -1,0 +1,40 @@
+{
+  "name": "anxietycore",
+  "version": "1.0.0",
+  "description": "AnxietyCore — AI-powered anxiety regulation and wellbeing platform",
+  "private": true,
+  "homepage": ".",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx serve . -p 3000 --no-clipboard",
+    "serve": "npx serve . -p 3000",
+    "lint": "node scripts/lint-check.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "anxietycore",
+    "mental-health",
+    "wellbeing",
+    "cbt",
+    "supabase",
+    "pwa"
+  ],
+  "license": "UNLICENSED",
+  "author": "AnxietyCore",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/anxietycore.git"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "not dead",
+    "not IE 11"
+  ]
+}

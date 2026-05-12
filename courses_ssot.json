@@ -1,0 +1,9 @@
+{
+  "ANXIETYCORE_ADDONS": [
+    { "id": "panic_protocol",       "name": "Panic Attack Elimination Protocol",   "price": 97  },
+    { "id": "social_confidence",    "name": "Social Anxiety Confidence System",    "price": 147 },
+    { "id": "nervous_system_reset", "name": "Nervous System Reset Protocol",       "price": 197 },
+    { "id": "sleep_anxiety",        "name": "Sleep & Night Anxiety System",        "price": 97  },
+    { "id": "overthinking_reset",   "name": "Overthinking Reset System",           "price": 97  }
+  ]
+}

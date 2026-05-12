@@ -1,0 +1,6 @@
+{
+  "panic_protocol":     { "paypal": "https://www.paypal.com/ncp/payment/UBMAGTF9CMVVU?payment=success&courseId=panic_protocol" },
+  "sleep_anxiety":      { "paypal": "https://www.paypal.com/ncp/payment/NT224NXQJ5V92?payment=success&courseId=sleep_anxiety" },
+  "overthinking_reset": { "paypal": "https://www.paypal.com/ncp/payment/4R5YQAP7CGMQ4?payment=success&courseId=overthinking_reset" },
+  "personal_blueprint": { "paypal": "https://www.paypal.com/ncp/payment/ZALXKK4VHF2ZA?payment=success&courseId=personal_blueprint" }
+}
